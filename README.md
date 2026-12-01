@@ -117,9 +117,9 @@ Banco de Dados
 
 ### Repositórios relacionados
 
-- **soga-front** — interface, estética, aparência e experiência de uso do sistema.
-- **soga-back** — integração entre o frontend e o `soga-db`.
-- **soga-db** — API e banco de dados do sistema.
+- **[soga-front](https://github.com/MuriloAlvesII/soga-frontend.git)** — interface, estética, aparência e experiência de uso do sistema.
+- **[soga-back](https://github.com/MuriloAlvesII/soga-backend.git)** — integração entre o frontend e o `soga-db`.
+- **[soga-db](https://github.com/MuriloAlvesII/soga-db.git)** — API e banco de dados do sistema.
 
 ## Status
 
@@ -127,4 +127,4 @@ Em desenvolvimento.
 
 ## Projeto
 
-**SOGA — Sistema de Organização e Gestão de Arquivos**
+**[SOGA — Sistema de Organização e Gestão de Arquivos](https://github.com/MuriloAlvesII/Sistema-de-Organizacao-e-Gerenciamento-de-Arquivos.git)**
